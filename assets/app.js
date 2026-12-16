@@ -74,7 +74,7 @@
   onScroll();
   up.onclick = function () { scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
 
-  // resume where you left off
+  // resume at the last chapter read
   if (body.dataset.chapter) set('cc-last', +body.dataset.chapter);
   var start = $('#start'), last = get('cc-last', 0);
   if (start && last >= 1 && last <= 28) {

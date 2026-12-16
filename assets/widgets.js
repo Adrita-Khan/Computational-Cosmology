@@ -74,7 +74,7 @@
         O.x.fillStyle = c[1]; O.x.textAlign = 'left'; O.x.fillText(c[0], 52 + [0, 62, 110, 132][j], 38);
       });
       var zeq = r > 0 && m > 0 ? Math.round(m / r - 1) : null;
-      out.textContent = bad ? 'With these values there is no expanding solution from a Big Bang to today. Try a smaller Ω Λ.' :
+      out.textContent = bad ? 'With these values there is no expanding solution from a Big Bang to today. A solution requires a smaller Ω Λ.' :
         'Ω_k = ' + k.toFixed(3) + '   ·   age today: ' + (age ? age.toFixed(2) + ' Gyr' : 'n/a') + (zeq !== null ? '   ·   matter–radiation equality: z ≈ ' + zeq : '');
     }
     b.addEventListener('input', draw);

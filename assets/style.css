@@ -324,6 +324,33 @@ pre code{background:none;padding:0;font-size:inherit}
 .cite{background:var(--eq);border-radius:12px;padding:14px 16px;overflow-wrap:anywhere}
 .based{margin:28px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:var(--panel);font:16px/1.5 var(--ui);color:var(--muted)}
 
+/* ---------- prerequisites ---------- */
+.callout.ex{background:var(--eq);border-color:var(--line)}
+.needs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px;padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-radius:14px;font:15px/1.35 var(--ui)}
+.needs b{font-weight:600;flex-basis:100%}
+.needs span{color:var(--muted);flex-basis:100%;margin-top:-5px}
+.needs a{background:var(--soft);color:var(--ink);text-decoration:none;border-radius:999px;padding:7px 13px}
+.needs a:hover{color:var(--accent)}
+.needs.after{margin:2.4em 0 1em}
+ol.lessons{list-style:none;margin:0 0 1.6em;padding:0;display:grid;gap:10px}
+ol.lessons li{margin:0}
+ol.lessons .card{display:flex;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--ink);font-family:var(--ui);line-height:1.4}
+ol.lessons .card:hover{border-color:var(--accent)}
+ol.lessons .n{flex:0 0 1.6em;color:var(--accent);font-weight:600}
+ol.lessons b{display:block;font-weight:600}
+ol.lessons em{display:block;font-style:normal;color:var(--muted);font-size:15px;margin-top:2px}
+.prebanner{display:block;margin:32px 0 8px;padding:18px 20px;border-radius:16px;background:var(--soft);color:var(--ink);text-decoration:none;font:16px/1.45 var(--ui)}
+.prebanner b{display:block;font-weight:600;font-size:18px;color:var(--accent);margin-bottom:3px}
+.prebanner:hover{outline:1px solid var(--accent)}
+.lesson .display{overflow-x:auto;overflow-y:hidden}
+
+:root{--plot-alt:#a0530a}
+[data-theme=dark]{--plot-alt:#f0a35b}
+figure.plot .plot-svg{padding:14px 12px 4px}
+figure.plot .plot-svg svg{display:block;width:100%;height:auto;max-width:720px;margin:0 auto}
+figure.plot figcaption strong{display:block;margin-bottom:4px}
+@media (max-width:600px){figure.plot .plot-svg{overflow-x:auto}figure.plot .plot-svg svg{min-width:540px}}
+
 /* ---------- smaller screens ---------- */
 @media (max-width:1024px){
  .shell{grid-template-columns:minmax(0,1fr)}
